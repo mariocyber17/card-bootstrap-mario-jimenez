@@ -1,0 +1,8 @@
+ .foto-perfil {
+        width: 130px;
+        height: 140px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 15px auto 0;
+        display: block;
+    }
